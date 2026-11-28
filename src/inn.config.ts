@@ -79,7 +79,7 @@ export const inn: InnConfig = {
     title: 'お料理',
     lead: '吹き抜けのダイニングで、夕食と朝食をお出しします。',
     features: [
-      { title: '朝食', text: null, items: ['内容：那須牛乳やジュースも飲める、和洋のバイキング', '開始時間：8:00'] },
+      { title: '朝食', text: null, items: ['内容：近郊の農家から直接購入した有機米のご飯と、那須牛乳がつく和洋のバイキング', '開始時間：8:00'] },
       { title: '夕食', text: null, items: ['内容：栃木県産の豚の料理を中心にした和洋中の料理。手作りケーキは食べ放題', '開始時間：18:00'] },
     ],
     photos: [
@@ -152,7 +152,7 @@ export const inn: InnConfig = {
       title: 'Cuisine',
       lead: 'Dinner and breakfast are served in the dining room with a high ceiling.',
       features: [
-        { title: 'Breakfast', text: null, items: ['Menu: A Japanese and Western buffet, with Nasu milk and juice', 'Starts at: 8:00'] },
+        { title: 'Breakfast', text: null, items: ['Menu: A Japanese and Western buffet with organic rice bought directly from nearby farms, and Nasu milk', 'Starts at: 8:00'] },
         { title: 'Dinner', text: null, items: ['Menu: Japanese, Western and Chinese dishes, mainly with pork from Tochigi. Homemade cakes are all-you-can-eat', 'Starts at: 18:00'] },
       ],
       photos: [
