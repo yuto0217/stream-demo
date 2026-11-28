@@ -36,7 +36,7 @@ export const inn: InnConfig = {
   points: [
     {
       text: '24時間入れる天然温泉の貸切露天風呂',
-      description: '庭付きの貸切露天風呂が2つあり、中から鍵をかけて24時間お入りいただけます。屋根付きなので雨の日も入れて、予約はいりません。泉質は含硫黄-カルシウム・マグネシウム-硫酸塩温泉です。',
+      description: '庭付きの貸切露天風呂が2つあり、中から鍵をかけて24時間お入りいただけます。屋根付きなので雨の日も入れます。泉質は含硫黄-カルシウム・マグネシウム-硫酸塩温泉です。',
       photos: [
         { label: '庭付きの貸切露天風呂の写真', alt: '庭付きの貸切露天風呂', tone: 'moss' },
         { label: '屋根付きの露天風呂の写真', alt: '屋根付きの貸切露天風呂', tone: 'sky' },
@@ -63,10 +63,10 @@ export const inn: InnConfig = {
   // お部屋はどの宿でも書く。お食事は食事を出す宿は書く。温泉は宿の強みのときだけ書き、そうでなければ null
   rooms: {
     title: 'お部屋',
-    lead: '洋室・和室・和洋室と、山小屋風のロフトのあるお部屋があります。どのお部屋にもバス・トイレが付いています。',
+    lead: '洋室・和室・和洋室と、山小屋風のロフトのあるお部屋があります。どのお部屋にもバス・トイレが付いています。季節限定で、自然の中の大型テントに泊まる素泊まりのプランもございます。',
     features: [
       { title: '広さ', text: '6〜12畳' },
-      { title: 'ベッドタイプ', text: '洋室はセミダブルとシングル。和洋室・ロフト室はベッド2台と和室' },
+      { title: 'ベッドタイプ', text: '洋室はセミダブルとシングル。和洋室・ロフト室はベッド2台とお布団' },
       { title: '定員', text: 'お部屋により2〜6名' },
       { title: 'アメニティ', text: null, items: ['インターネット無料', '全室バス・トイレ付き', '冷暖房・テレビ・ドライヤー', 'タオル・歯ブラシ・シャンプー'] },
     ],
@@ -108,7 +108,7 @@ export const inn: InnConfig = {
     points: [
       {
         text: 'Private natural hot spring baths, open 24 hours',
-        description: 'There are two private open-air baths with gardens. You can lock the door from inside and use them 24 hours a day. They have roofs, so you can use them on rainy days, and no reservation is needed. The spring is a sulfur-containing calcium-magnesium-sulfate spring.',
+        description: 'There are two private open-air baths with gardens. You can lock the door from inside and use them 24 hours a day. They have roofs, so you can use them on rainy days. The spring is a sulfur-containing calcium-magnesium-sulfate spring.',
         photos: [
           { label: 'Photo of the private open-air bath with a garden', alt: 'A private open-air bath with a garden' },
           { label: 'Photo of the roofed open-air bath', alt: 'A private open-air bath with a roof' },
@@ -136,10 +136,10 @@ export const inn: InnConfig = {
     bookingLabel: 'Check Availability',
     rooms: {
       title: 'Rooms',
-      lead: 'We have Western-style, Japanese-style and Japanese-Western rooms, and cabin-style rooms with a loft. Every room has its own bath and toilet.',
+      lead: 'We have Western-style, Japanese-style and Japanese-Western rooms, and cabin-style rooms with a loft. Every room has its own bath and toilet. For a limited season, we also offer a room-only plan in a large tent surrounded by nature.',
       features: [
         { title: 'Size', text: '6 to 12 tatami mats' },
-        { title: 'Beds', text: 'Western-style rooms have a semi-double and a single bed. Japanese-Western and loft rooms have two beds and a tatami area' },
+        { title: 'Beds', text: 'Western-style rooms have a semi-double and a single bed. Japanese-Western and loft rooms have two beds and futons' },
         { title: 'Capacity', text: '2 to 6 guests, depending on the room' },
         { title: 'Amenities', text: null, items: ['Free internet', 'Private bath and toilet in every room', 'Air conditioning, TV and hair dryer', 'Towels, toothbrush and shampoo'] },
       ],
