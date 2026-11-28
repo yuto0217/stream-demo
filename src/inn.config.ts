@@ -51,11 +51,11 @@ export const inn: InnConfig = {
       ],
     },
     {
-      text: '那須高原の真ん中で、観光に便利',
-      description: 'バス停「守子坂」から歩いて5分。サファリパークへは歩いて5分、南ヶ丘牧場へは車で3分、那須ハイランドパークへは車で5分と、那須の観光地へ出かけやすい場所にあります。',
+      text: 'ペットとも、お子さま連れでも',
+      description: 'ペットとご一緒にお泊まりいただけます（ケージをお持ちください）。お子さま用の椅子や、おもちゃのあるプレイコーナー、絵本もご用意しています。ミルク用のお湯と電子レンジは24時間お使いいただけます。',
       photos: [
-        { label: '洋館風の宿の外観の写真', alt: '那須高原に建つ洋館風のペンション ストリーム', tone: 'wood' },
-        { label: '近くの牧場の写真', alt: '那須高原の牧場', tone: 'sky' },
+        { label: 'プレイコーナーの写真', alt: 'おもちゃのあるプレイコーナー', tone: 'sky' },
+        { label: 'ペットと過ごすお部屋の写真', alt: 'ペットと一緒に過ごすお部屋', tone: 'wood' },
       ],
     },
   ],
@@ -123,11 +123,11 @@ export const inn: InnConfig = {
         ],
       },
       {
-        text: 'In the heart of Nasu, close to the sights',
-        description: 'A 5-minute walk from the Morikozaka bus stop. the safari park is a 5-minute walk away, Minamigaoka Farm is 3 minutes by car, and Nasu Highland Park is 5 minutes by car, so it is easy to get around Nasu.',
+        text: 'Welcome with pets and children',
+        description: 'You can stay with your pet (please bring a cage). We have chairs for children, a play corner with toys, and picture books. Hot water for baby formula and a microwave are available 24 hours a day.',
         photos: [
-          { label: 'Photo of the Western-style building', alt: 'Pension Stream, a Western-style building in the Nasu Highlands' },
-          { label: 'Photo of a nearby farm', alt: 'A farm in the Nasu Highlands' },
+          { label: 'Photo of the play corner', alt: 'A play corner with toys' },
+          { label: 'Photo of a room with a pet', alt: 'A guest room with a pet' },
         ],
       },
     ],
