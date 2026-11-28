@@ -68,7 +68,7 @@ export const inn: InnConfig = {
       { title: '広さ', text: '6〜12畳' },
       { title: 'ベッドタイプ', text: '洋室はセミダブルとシングル。和洋室・ロフト室はベッド2台とお布団' },
       { title: '定員', text: 'お部屋により2〜6名' },
-      { title: 'アメニティ', text: null, items: ['インターネット無料', '全室バス・トイレ付き', '冷暖房・テレビ・ドライヤー', 'タオル・歯ブラシ・シャンプー'] },
+      { title: '設備', text: null, items: ['Wi-Fi あり', '全室バス・トイレ付き', '冷暖房・テレビ・ドライヤー', 'タオル・歯ブラシあり'] },
     ],
     photos: [
       { label: '和洋室の写真', alt: 'ベッドと和室のある和洋室', tone: 'moss' },
@@ -79,7 +79,7 @@ export const inn: InnConfig = {
     title: 'お料理',
     lead: '吹き抜けのダイニングで、夕食と朝食をお出しします。',
     features: [
-      { title: '朝食', text: null, items: ['内容：那須牛乳やジュースも飲める、和洋のバイキング', '開始時間：8:00'] },
+      { title: '朝食', text: null, items: ['内容：近郊の農家から直接購入した有機米のご飯と、那須牛乳がつく和洋のバイキング', '開始時間：8:00'] },
       { title: '夕食', text: null, items: ['内容：栃木県産の豚の料理を中心にした和洋中の料理。手作りケーキは食べ放題', '開始時間：18:00'] },
     ],
     photos: [
@@ -141,7 +141,7 @@ export const inn: InnConfig = {
         { title: 'Size', text: '6 to 12 tatami mats' },
         { title: 'Beds', text: 'Western-style rooms have a semi-double and a single bed. Japanese-Western and loft rooms have two beds and futons' },
         { title: 'Capacity', text: '2 to 6 guests, depending on the room' },
-        { title: 'Amenities', text: null, items: ['Free internet', 'Private bath and toilet in every room', 'Air conditioning, TV and hair dryer', 'Towels, toothbrush and shampoo'] },
+        { title: 'Facilities', text: null, items: ['Wi-Fi available', 'Private bath and toilet in every room', 'Air conditioning, TV and hair dryer', 'Towels and toothbrushes provided'] },
       ],
       photos: [
         { label: 'Photo of a Japanese-Western room', alt: 'A Japanese-Western room with beds and a tatami area' },
@@ -152,7 +152,7 @@ export const inn: InnConfig = {
       title: 'Cuisine',
       lead: 'Dinner and breakfast are served in the dining room with a high ceiling.',
       features: [
-        { title: 'Breakfast', text: null, items: ['Menu: A Japanese and Western buffet, with Nasu milk and juice', 'Starts at: 8:00'] },
+        { title: 'Breakfast', text: null, items: ['Menu: A Japanese and Western buffet with organic rice bought directly from nearby farms, and Nasu milk', 'Starts at: 8:00'] },
         { title: 'Dinner', text: null, items: ['Menu: Japanese, Western and Chinese dishes, mainly with pork from Tochigi. Homemade cakes are all-you-can-eat', 'Starts at: 18:00'] },
       ],
       photos: [
