@@ -18,7 +18,7 @@ export const inn: InnConfig = {
   area: '那須高原',
   description: '那須高原のペンション「ペンション ストリーム」。',
   intro: null,
-  catchcopy: ['那須高原の真ん中にある、天然温泉の貸切露天と露天風呂付きのお部屋がある洋館のペンションです。'],
+  catchcopy: ['那須高原の真ん中にある、天然温泉の貸切露天風呂がある洋館のペンションです。'],
   theme: 'yama',
   tabs: [
     { to: '/rooms', label: '客室' },
@@ -31,17 +31,9 @@ export const inn: InnConfig = {
   hero: [
     { label: '庭付きの貸切露天風呂の写真', alt: '庭付きの貸切露天風呂', tone: 'moss' },
     { label: '那須高原の洋館風の宿の外観の写真', alt: '那須高原に建つ洋館風のペンション ストリーム', tone: 'wood' },
-    { label: '露天風呂付きのお部屋の写真', alt: 'お部屋専用の露天岩風呂', tone: 'sky' },
+    { label: '手作りケーキが並ぶデザートの写真', alt: '手作りのケーキやババロア', tone: 'kaki' },
   ],
   points: [
-    {
-      text: 'お部屋専用の露天風呂が付いたお部屋',
-      description: '6つのお部屋に、お部屋専用の露天岩風呂が付いています。お部屋にいながら、好きな時間にゆっくりと露天風呂をお楽しみいただけます。',
-      photos: [
-        { label: 'お部屋の露天岩風呂の写真', alt: 'お部屋専用の露天岩風呂', tone: 'moss' },
-        { label: '露天風呂付きの和洋室の写真', alt: '露天風呂付きの和洋室', tone: 'wood' },
-      ],
-    },
     {
       text: '24時間入れる天然温泉の貸切露天風呂',
       description: '庭付きの貸切露天風呂が2つあり、中から鍵をかけて24時間お入りいただけます。屋根付きなので雨の日も入れて、予約はいりません。泉質は含硫黄-カルシウム・マグネシウム-硫酸塩温泉です。',
@@ -58,6 +50,14 @@ export const inn: InnConfig = {
         { label: '夕食の写真', alt: '栃木県産の豚を使った夕食', tone: 'wood' },
       ],
     },
+    {
+      text: '那須高原の真ん中で、観光に便利',
+      description: 'バス停「守子坂」から歩いて5分。サファリパークへは歩いて5分、南ヶ丘牧場へは車で3分、那須ハイランドパークへは車で5分と、那須の観光地へ出かけやすい場所にあります。',
+      photos: [
+        { label: '洋館風の宿の外観の写真', alt: '那須高原に建つ洋館風のペンション ストリーム', tone: 'wood' },
+        { label: '近くの牧場の写真', alt: '那須高原の牧場', tone: 'sky' },
+      ],
+    },
   ],
   pointsTitle: 'ストリームの特徴',
   // お部屋はどの宿でも書く。お食事は食事を出す宿は書く。温泉は宿の強みのときだけ書き、そうでなければ null
@@ -71,7 +71,7 @@ export const inn: InnConfig = {
       { title: 'アメニティ', text: null, items: ['インターネット無料', '全室バス・トイレ付き', '冷暖房・テレビ・ドライヤー', 'タオル・歯ブラシ・シャンプー'] },
     ],
     photos: [
-      { label: '露天風呂付きのお部屋の写真', alt: '専用の露天風呂付きのお部屋', tone: 'moss' },
+      { label: '和洋室の写真', alt: 'ベッドと和室のある和洋室', tone: 'moss' },
       { label: '和洋ロフト室の写真', alt: '和洋ロフト室', tone: 'wood' },
     ],
   },
@@ -98,22 +98,14 @@ export const inn: InnConfig = {
     area: 'Nasu Highlands',
     description: 'Pension Stream, a pension in the Nasu Highlands.',
     intro: null,
-    catchcopy: ['A Western-style pension in the heart of the Nasu Highlands, with private natural hot spring baths and rooms with their own open-air bath.'],
+    catchcopy: ['A Western-style pension in the heart of the Nasu Highlands, with private natural hot spring open-air baths.'],
     tabs: { '/rooms': 'Rooms', '/cuisine': 'Cuisine', '/access': 'Access' },
     hero: [
       { label: 'Photo of the private open-air bath with a garden', alt: 'A private open-air bath with a garden' },
       { label: 'Photo of the Western-style building in the Nasu Highlands', alt: 'Pension Stream, a Western-style building in the Nasu Highlands' },
-      { label: 'Photo of a room with an open-air bath', alt: 'A rock open-air bath for the room only' },
+      { label: 'Photo of homemade cakes for dessert', alt: 'Homemade cakes and bavarois' },
     ],
     points: [
-      {
-        text: 'Rooms with their own open-air bath',
-        description: 'Six rooms have a rock open-air bath just for the room. You can enjoy the open-air bath at your own pace, whenever you like, without leaving your room.',
-        photos: [
-          { label: 'Photo of the rock open-air bath in a room', alt: 'A rock open-air bath for the room only' },
-          { label: 'Photo of a Japanese-Western room with an open-air bath', alt: 'A Japanese-Western room with an open-air bath' },
-        ],
-      },
       {
         text: 'Private natural hot spring baths, open 24 hours',
         description: 'There are two private open-air baths with gardens. You can lock the door from inside and use them 24 hours a day. They have roofs, so you can use them on rainy days, and no reservation is needed. The spring is a sulfur-containing calcium-magnesium-sulfate spring.',
@@ -130,6 +122,14 @@ export const inn: InnConfig = {
           { label: 'Photo of dinner', alt: 'A dinner with pork from Tochigi' },
         ],
       },
+      {
+        text: 'In the heart of Nasu, close to the sights',
+        description: 'A 5-minute walk from the Morikozaka bus stop. the safari park is a 5-minute walk away, Minamigaoka Farm is 3 minutes by car, and Nasu Highland Park is 5 minutes by car, so it is easy to get around Nasu.',
+        photos: [
+          { label: 'Photo of the Western-style building', alt: 'Pension Stream, a Western-style building in the Nasu Highlands' },
+          { label: 'Photo of a nearby farm', alt: 'A farm in the Nasu Highlands' },
+        ],
+      },
     ],
     pointsTitle: 'Features of Stream',
     access: 'About 30 minutes by bus from JR Nasushiobara Station, get off at "Morikozaka", then a 5-minute walk. About 7 km from Nasu IC on the Tohoku Expressway via Nasu Kaido',
@@ -144,7 +144,7 @@ export const inn: InnConfig = {
         { title: 'Amenities', text: null, items: ['Free internet', 'Private bath and toilet in every room', 'Air conditioning, TV and hair dryer', 'Towels, toothbrush and shampoo'] },
       ],
       photos: [
-        { label: 'Photo of a room with an open-air bath', alt: 'A room with its own open-air bath' },
+        { label: 'Photo of a Japanese-Western room', alt: 'A Japanese-Western room with beds and a tatami area' },
         { label: 'Photo of a Japanese-Western loft room', alt: 'A Japanese-Western loft room' },
       ],
     },
