@@ -68,7 +68,7 @@ export const inn: InnConfig = {
       { title: '広さ', text: '6〜12畳' },
       { title: 'ベッドタイプ', text: '洋室はセミダブルとシングル。和洋室・ロフト室はベッド2台とお布団' },
       { title: '定員', text: 'お部屋により2〜6名' },
-      { title: 'アメニティ', text: null, items: ['インターネット無料', '全室バス・トイレ付き', '冷暖房・テレビ・ドライヤー', 'タオル・歯ブラシ・シャンプー'] },
+      { title: '設備', text: null, items: ['Wi-Fi あり', '全室バス・トイレ付き', '冷暖房・テレビ・ドライヤー', 'タオル・歯ブラシあり'] },
     ],
     photos: [
       { label: '和洋室の写真', alt: 'ベッドと和室のある和洋室', tone: 'moss' },
@@ -141,7 +141,7 @@ export const inn: InnConfig = {
         { title: 'Size', text: '6 to 12 tatami mats' },
         { title: 'Beds', text: 'Western-style rooms have a semi-double and a single bed. Japanese-Western and loft rooms have two beds and futons' },
         { title: 'Capacity', text: '2 to 6 guests, depending on the room' },
-        { title: 'Amenities', text: null, items: ['Free internet', 'Private bath and toilet in every room', 'Air conditioning, TV and hair dryer', 'Towels, toothbrush and shampoo'] },
+        { title: 'Facilities', text: null, items: ['Wi-Fi available', 'Private bath and toilet in every room', 'Air conditioning, TV and hair dryer', 'Towels and toothbrushes provided'] },
       ],
       photos: [
         { label: 'Photo of a Japanese-Western room', alt: 'A Japanese-Western room with beds and a tatami area' },
