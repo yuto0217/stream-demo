@@ -18,7 +18,7 @@ export const inn: InnConfig = {
   area: '那須高原',
   description: '那須高原のペンション「ペンション ストリーム」。',
   intro: null,
-  catchcopy: null,
+  catchcopy: ['那須高原の真ん中にある、天然温泉の貸切露天と露天風呂付きのお部屋がある洋館のペンションです。'],
   theme: 'yama',
   tabs: [
     { to: '/rooms', label: '客室' },
@@ -31,31 +31,134 @@ export const inn: InnConfig = {
   hero: [
     { label: '庭付きの貸切露天風呂の写真', alt: '庭付きの貸切露天風呂', tone: 'moss' },
     { label: '那須高原の洋館風の宿の外観の写真', alt: '那須高原に建つ洋館風のペンション ストリーム', tone: 'wood' },
-    { label: 'デザートが並ぶ夕食の写真', alt: 'ケーキやババロアが並ぶ夕食', tone: 'kaki' },
+    { label: '露天風呂付きのお部屋の写真', alt: 'お部屋専用の露天岩風呂', tone: 'sky' },
   ],
   points: [
     {
-      text: '24時間入れる天然温泉の貸切露天風呂',
-      description: '庭付きの貸切露天風呂が2つあり、中から鍵をかけて24時間お入りいただけます。露天風呂付きのお部屋もございます。',
+      text: 'お部屋専用の露天風呂が付いたお部屋',
+      description: '6つのお部屋に、お部屋専用の露天岩風呂が付いています。お部屋にいながら、好きな時間にゆっくりと露天風呂をお楽しみいただけます。',
       photos: [
-        { label: '貸切露天風呂の写真', alt: '庭付きの貸切露天風呂', tone: 'moss' },
-        { label: '露天風呂付きの客室の写真', alt: '露天風呂付きの客室', tone: 'wood' },
+        { label: 'お部屋の露天岩風呂の写真', alt: 'お部屋専用の露天岩風呂', tone: 'moss' },
+        { label: '露天風呂付きの和洋室の写真', alt: '露天風呂付きの和洋室', tone: 'wood' },
       ],
     },
     {
-      text: 'ケーキが食べ放題の夕食',
-      description: '夕食では、ケーキやババロアなどを食べ放題でお楽しみいただけます。朝食は那須の牛乳つきの和洋バイキングです。',
+      text: '24時間入れる天然温泉の貸切露天風呂',
+      description: '庭付きの貸切露天風呂が2つあり、中から鍵をかけて24時間お入りいただけます。屋根付きなので雨の日も入れて、予約はいりません。泉質は含硫黄-カルシウム・マグネシウム-硫酸塩温泉です。',
       photos: [
-        { label: '夕食のデザートの写真', alt: 'ケーキやババロアのデザート', tone: 'kaki' },
-        { label: '朝食バイキングの写真', alt: '和洋の朝食バイキング', tone: 'sky' },
+        { label: '庭付きの貸切露天風呂の写真', alt: '庭付きの貸切露天風呂', tone: 'moss' },
+        { label: '屋根付きの露天風呂の写真', alt: '屋根付きの貸切露天風呂', tone: 'sky' },
+      ],
+    },
+    {
+      text: '手作りケーキが食べ放題の夕食',
+      description: '夕食は、栃木県産の豚を使った料理が中心です。デザートには、チョコやチーズのケーキ、ババロア、プリンなどの手作りのケーキが食べ放題で、コーヒー・紅茶も飲み放題です。',
+      photos: [
+        { label: '手作りケーキが並ぶデザートの写真', alt: '手作りのケーキやババロア', tone: 'kaki' },
+        { label: '夕食の写真', alt: '栃木県産の豚を使った夕食', tone: 'wood' },
       ],
     },
   ],
-  pointsTitle: 'ストリームの魅力',
+  pointsTitle: 'ストリームの特徴',
+  // お部屋はどの宿でも書く。お食事は食事を出す宿は書く。温泉は宿の強みのときだけ書き、そうでなければ null
+  rooms: {
+    title: 'お部屋',
+    lead: '洋室・和室・和洋室と、山小屋風のロフトのあるお部屋があります。どのお部屋にもバス・トイレが付いています。',
+    features: [
+      { title: '広さ', text: '6〜12畳' },
+      { title: 'ベッドタイプ', text: '洋室はセミダブルとシングル。和洋室・ロフト室はベッド2台と和室' },
+      { title: '定員', text: 'お部屋により2〜6名' },
+      { title: 'アメニティ', text: null, items: ['インターネット無料', '全室バス・トイレ付き', '冷暖房・テレビ・ドライヤー', 'タオル・歯ブラシ・シャンプー'] },
+    ],
+    photos: [
+      { label: '露天風呂付きのお部屋の写真', alt: '専用の露天風呂付きのお部屋', tone: 'moss' },
+      { label: '和洋ロフト室の写真', alt: '和洋ロフト室', tone: 'wood' },
+    ],
+  },
+  cuisine: {
+    title: 'お料理',
+    lead: '吹き抜けのダイニングで、夕食と朝食をお出しします。',
+    features: [
+      { title: '朝食', text: null, items: ['内容：那須牛乳やジュースも飲める、和洋のバイキング', '開始時間：8:00'] },
+      { title: '夕食', text: null, items: ['内容：栃木県産の豚の料理を中心にした和洋中の料理。手作りケーキは食べ放題', '開始時間：18:00'] },
+    ],
+    photos: [
+      { label: '吹き抜けのダイニングの写真', alt: '吹き抜けのダイニング', tone: 'kaki' },
+      { label: '朝食のバイキングの写真', alt: '和洋の朝食バイキング', tone: 'wood' },
+    ],
+  },
+  bath: null,
   access: 'JR那須塩原駅からバスで約30分「守子坂」下車、徒歩5分。東北自動車道 那須ICから那須街道で約7km',
   address: '栃木県那須郡那須町湯本766',
-  bookingUrl: null,
+  bookingUrl: 'https://www.jalan.net/yad319411/plan/',
   bookingLabel: '空室を見る',
   heroBooking: true,
-  en: null,
+  en: {
+    name: 'Pension Stream',
+    area: 'Nasu Highlands',
+    description: 'Pension Stream, a pension in the Nasu Highlands.',
+    intro: null,
+    catchcopy: ['A Western-style pension in the heart of the Nasu Highlands, with private natural hot spring baths and rooms with their own open-air bath.'],
+    tabs: { '/rooms': 'Rooms', '/cuisine': 'Cuisine', '/access': 'Access' },
+    hero: [
+      { label: 'Photo of the private open-air bath with a garden', alt: 'A private open-air bath with a garden' },
+      { label: 'Photo of the Western-style building in the Nasu Highlands', alt: 'Pension Stream, a Western-style building in the Nasu Highlands' },
+      { label: 'Photo of a room with an open-air bath', alt: 'A rock open-air bath for the room only' },
+    ],
+    points: [
+      {
+        text: 'Rooms with their own open-air bath',
+        description: 'Six rooms have a rock open-air bath just for the room. You can enjoy the open-air bath at your own pace, whenever you like, without leaving your room.',
+        photos: [
+          { label: 'Photo of the rock open-air bath in a room', alt: 'A rock open-air bath for the room only' },
+          { label: 'Photo of a Japanese-Western room with an open-air bath', alt: 'A Japanese-Western room with an open-air bath' },
+        ],
+      },
+      {
+        text: 'Private natural hot spring baths, open 24 hours',
+        description: 'There are two private open-air baths with gardens. You can lock the door from inside and use them 24 hours a day. They have roofs, so you can use them on rainy days, and no reservation is needed. The spring is a sulfur-containing calcium-magnesium-sulfate spring.',
+        photos: [
+          { label: 'Photo of the private open-air bath with a garden', alt: 'A private open-air bath with a garden' },
+          { label: 'Photo of the roofed open-air bath', alt: 'A private open-air bath with a roof' },
+        ],
+      },
+      {
+        text: 'Dinner with all-you-can-eat homemade cakes',
+        description: 'Dinner centers on dishes made with pork from Tochigi. For dessert, you can enjoy as many homemade cakes as you like, such as chocolate cake, cheesecake, bavarois and pudding, with free coffee and tea.',
+        photos: [
+          { label: 'Photo of homemade cakes for dessert', alt: 'Homemade cakes and bavarois' },
+          { label: 'Photo of dinner', alt: 'A dinner with pork from Tochigi' },
+        ],
+      },
+    ],
+    pointsTitle: 'Features of Stream',
+    access: 'About 30 minutes by bus from JR Nasushiobara Station, get off at "Morikozaka", then a 5-minute walk. About 7 km from Nasu IC on the Tohoku Expressway via Nasu Kaido',
+    bookingLabel: 'Check Availability',
+    rooms: {
+      title: 'Rooms',
+      lead: 'We have Western-style, Japanese-style and Japanese-Western rooms, and cabin-style rooms with a loft. Every room has its own bath and toilet.',
+      features: [
+        { title: 'Size', text: '6 to 12 tatami mats' },
+        { title: 'Beds', text: 'Western-style rooms have a semi-double and a single bed. Japanese-Western and loft rooms have two beds and a tatami area' },
+        { title: 'Capacity', text: '2 to 6 guests, depending on the room' },
+        { title: 'Amenities', text: null, items: ['Free internet', 'Private bath and toilet in every room', 'Air conditioning, TV and hair dryer', 'Towels, toothbrush and shampoo'] },
+      ],
+      photos: [
+        { label: 'Photo of a room with an open-air bath', alt: 'A room with its own open-air bath' },
+        { label: 'Photo of a Japanese-Western loft room', alt: 'A Japanese-Western loft room' },
+      ],
+    },
+    cuisine: {
+      title: 'Cuisine',
+      lead: 'Dinner and breakfast are served in the dining room with a high ceiling.',
+      features: [
+        { title: 'Breakfast', text: null, items: ['Menu: A Japanese and Western buffet, with Nasu milk and juice', 'Starts at: 8:00'] },
+        { title: 'Dinner', text: null, items: ['Menu: Japanese, Western and Chinese dishes, mainly with pork from Tochigi. Homemade cakes are all-you-can-eat', 'Starts at: 18:00'] },
+      ],
+      photos: [
+        { label: 'Photo of the dining room with a high ceiling', alt: 'The dining room with a high ceiling' },
+        { label: 'Photo of the breakfast buffet', alt: 'A Japanese and Western breakfast buffet' },
+      ],
+    },
+  },
 }
