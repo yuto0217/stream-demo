@@ -51,7 +51,7 @@ export const inn: InnConfig = {
       ],
     },
     {
-      text: 'ペットとも、お子さま連れでも',
+      text: 'お子さま・ペットと一緒に泊まれます',
       description: 'ペットとご一緒にお泊まりいただけます（ケージをお持ちください）。お子さま用の椅子や、おもちゃのあるプレイコーナー、絵本もご用意しています。ミルク用のお湯と電子レンジは24時間お使いいただけます。',
       photos: [
         { label: 'プレイコーナーの写真', alt: 'おもちゃのあるプレイコーナー', tone: 'sky' },
@@ -63,12 +63,12 @@ export const inn: InnConfig = {
   // お部屋はどの宿でも書く。お食事は食事を出す宿は書く。温泉は宿の強みのときだけ書き、そうでなければ null
   rooms: {
     title: 'お部屋',
-    lead: '洋室・和室・和洋室と、山小屋風のロフトのあるお部屋があります。どのお部屋にもバス・トイレが付いています。季節限定で、自然の中の大型テントに泊まる素泊まりのプランもございます。',
+    lead: '洋室・和室・和洋室と、山小屋風のロフトのあるお部屋があります。季節限定で、自然の中の大型テントに泊まる素泊まりのプランもございます。',
     features: [
       { title: '広さ', text: '6〜12畳' },
       { title: 'ベッドタイプ', text: '洋室はセミダブルとシングル。和洋室・ロフト室はベッド2台とお布団' },
       { title: '定員', text: 'お部屋により2〜6名' },
-      { title: '設備', text: null, items: ['Wi-Fi あり', '全室バス・トイレ付き', '冷暖房・テレビ・ドライヤー', 'タオル・歯ブラシあり'] },
+      { title: '設備', text: null, items: ['Wi-Fi あり', '全室バス・トイレ付き', 'タオル・歯ブラシあり'] },
     ],
     photos: [
       { label: '和洋室の写真', alt: 'ベッドと和室のある和洋室', tone: 'moss' },
@@ -123,7 +123,7 @@ export const inn: InnConfig = {
         ],
       },
       {
-        text: 'Welcome with pets and children',
+        text: 'Stay with your children and pets',
         description: 'You can stay with your pet (please bring a cage). We have chairs for children, a play corner with toys, and picture books. Hot water for baby formula and a microwave are available 24 hours a day.',
         photos: [
           { label: 'Photo of the play corner', alt: 'A play corner with toys' },
@@ -136,12 +136,12 @@ export const inn: InnConfig = {
     bookingLabel: 'Check Availability',
     rooms: {
       title: 'Rooms',
-      lead: 'We have Western-style, Japanese-style and Japanese-Western rooms, and cabin-style rooms with a loft. Every room has its own bath and toilet. For a limited season, we also offer a room-only plan in a large tent surrounded by nature.',
+      lead: 'We have Western-style, Japanese-style and Japanese-Western rooms, and cabin-style rooms with a loft. For a limited season, we also offer a room-only plan in a large tent surrounded by nature.',
       features: [
         { title: 'Size', text: '6 to 12 tatami mats' },
         { title: 'Beds', text: 'Western-style rooms have a semi-double and a single bed. Japanese-Western and loft rooms have two beds and futons' },
         { title: 'Capacity', text: '2 to 6 guests, depending on the room' },
-        { title: 'Facilities', text: null, items: ['Wi-Fi available', 'Private bath and toilet in every room', 'Air conditioning, TV and hair dryer', 'Towels and toothbrushes provided'] },
+        { title: 'Facilities', text: null, items: ['Wi-Fi available', 'Private bath and toilet in every room', 'Towels and toothbrushes provided'] },
       ],
       photos: [
         { label: 'Photo of a Japanese-Western room', alt: 'A Japanese-Western room with beds and a tatami area' },
