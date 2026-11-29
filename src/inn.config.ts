@@ -63,7 +63,7 @@ export const inn: InnConfig = {
   // お部屋はどの宿でも書く。お食事は食事を出す宿は書く。温泉は宿の強みのときだけ書き、そうでなければ null
   rooms: {
     title: 'お部屋',
-    lead: '洋室・和室・和洋室と、山小屋風のロフトのあるお部屋があります。どのお部屋にもバス・トイレが付いています。季節限定で、自然の中の大型テントに泊まる素泊まりのプランもございます。',
+    lead: '洋室・和室・和洋室と、山小屋風のロフトのあるお部屋があります。季節限定で、自然の中の大型テントに泊まる素泊まりのプランもございます。',
     features: [
       { title: '広さ', text: '6〜12畳' },
       { title: 'ベッドタイプ', text: '洋室はセミダブルとシングル。和洋室・ロフト室はベッド2台とお布団' },
@@ -136,7 +136,7 @@ export const inn: InnConfig = {
     bookingLabel: 'Check Availability',
     rooms: {
       title: 'Rooms',
-      lead: 'We have Western-style, Japanese-style and Japanese-Western rooms, and cabin-style rooms with a loft. Every room has its own bath and toilet. For a limited season, we also offer a room-only plan in a large tent surrounded by nature.',
+      lead: 'We have Western-style, Japanese-style and Japanese-Western rooms, and cabin-style rooms with a loft. For a limited season, we also offer a room-only plan in a large tent surrounded by nature.',
       features: [
         { title: 'Size', text: '6 to 12 tatami mats' },
         { title: 'Beds', text: 'Western-style rooms have a semi-double and a single bed. Japanese-Western and loft rooms have two beds and futons' },
