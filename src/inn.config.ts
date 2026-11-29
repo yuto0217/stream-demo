@@ -51,7 +51,7 @@ export const inn: InnConfig = {
       ],
     },
     {
-      text: 'ペットとも、お子さま連れでも',
+      text: 'お子さま・ペットと一緒に泊まれます',
       description: 'ペットとご一緒にお泊まりいただけます（ケージをお持ちください）。お子さま用の椅子や、おもちゃのあるプレイコーナー、絵本もご用意しています。ミルク用のお湯と電子レンジは24時間お使いいただけます。',
       photos: [
         { label: 'プレイコーナーの写真', alt: 'おもちゃのあるプレイコーナー', tone: 'sky' },
@@ -123,7 +123,7 @@ export const inn: InnConfig = {
         ],
       },
       {
-        text: 'Welcome with pets and children',
+        text: 'Stay with your children and pets',
         description: 'You can stay with your pet (please bring a cage). We have chairs for children, a play corner with toys, and picture books. Hot water for baby formula and a microwave are available 24 hours a day.',
         photos: [
           { label: 'Photo of the play corner', alt: 'A play corner with toys' },
