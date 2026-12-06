@@ -3,17 +3,47 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- 提案用の見本サイトのため検索エンジンに載せない（本番公開時に削除） -->
+    <!-- ご提案用の見本サイトのため、検索結果には出さない（本番公開時に外す） -->
     <meta name="robots" content="noindex, nofollow" />
-    <meta name="theme-color" content="#ffffff" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#2d5547" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- 書体。使われる文字の分だけ読み込まれる -->
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@500;600&family=Cormorant+Garamond:wght@500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap"
     />
-    <!-- <title> と description は各ページの PageMeta が出力する -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ペンション ストリーム（見本サイト）" />
+    <meta property="og:title" content="ペンション ストリーム｜那須高原、天然温泉の貸切露天と露天風呂付きのお部屋（見本サイト）" />
+    <meta
+      property="og:description"
+      content="栃木県那須町、那須高原の真ん中にある「ペンション ストリーム」のホームページの見本です。24時間入れる天然温泉の貸切露天風呂と、露天風呂付きのお部屋がある洋館のペンションです。"
+    />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- 構造化データ（宿の基本情報）。クローラーが JavaScript を実行しなくても読めるよう、ここに直接書く -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LodgingBusiness",
+        "name": "ペンション ストリーム",
+        "telephone": "+81-287-76-2882",
+        "email": "stream@mua.biglobe.ne.jp",
+        "address": {
+          "@type": "PostalAddress",
+          "postalCode": "325-0301",
+          "addressRegion": "栃木県",
+          "addressLocality": "那須郡那須町",
+          "streetAddress": "湯本766",
+          "addressCountry": "JP"
+        },
+        "checkinTime": "15:00",
+        "checkoutTime": "10:00"
+      }
+    </script>
+    <title>ペンション ストリーム｜那須高原、天然温泉の貸切露天と露天風呂付きのお部屋（見本サイト）</title>
   </head>
   <body>
     <div id="root"></div>
